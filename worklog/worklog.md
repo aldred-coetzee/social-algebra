@@ -1,10 +1,10 @@
 # social-algebra work log
 
-_Generated 2026-12-01 03:30 (all time). Git history predates the transcripts (box sessions began 2026-09-13)._
+_Generated 2026-12-02 03:30 (all time). Git history predates the transcripts (box sessions began 2026-09-13)._
 
 | Repo | First | Last | Ses | Prm | Brf | Act h | Wall h | Trn | Tool | Agt | In M | Out M | CR M | Cmt | + | − | Jobs | Job m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| social-algebra | 2026-10-29 | 2026-11-30 | 3 | 6 | 2 | 0.1 | 253.3 | 35 | 14 | 0 | 0.0 | 0.0 | 0.9 | 162 | 91588 | 4805 | 0 | 0 |
+| social-algebra | 2026-10-29 | 2026-12-01 | 3 | 6 | 2 | 0.1 | 253.3 | 35 | 14 | 0 | 0.0 | 0.0 | 0.9 | 163 | 91606 | 4816 | 0 | 0 |
 
 ## Sessions
 
@@ -50,6 +50,7 @@ _Generated 2026-12-01 03:30 (all time). Git history predates the transcripts (bo
 | 2026-11-28 | 0.0 | 0 | 1 |
 | 2026-11-29 | 0.0 | 0 | 1 |
 | 2026-11-30 | 0.0 | 0 | 1 |
+| 2026-12-01 | 0.0 | 0 | 1 |
 
 ## Jobs
 
