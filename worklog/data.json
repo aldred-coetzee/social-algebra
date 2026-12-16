@@ -1,36 +1,37 @@
 {
  "repo": "social-algebra",
- "generated": "2026-12-15 03:30",
+ "generated": "2026-12-16 03:30",
  "scope": "all time",
  "idle_gap_min": 15,
  "totals": {
   "repo": "social-algebra",
   "first": "2026-10-29T00:47:41+01:00",
-  "last": "2026-12-14T03:31:17+01:00",
-  "sessions": 3,
-  "prompts": 6,
+  "last": "2026-12-15T03:31:14+01:00",
+  "sessions": 2,
+  "prompts": 5,
   "briefs": 2,
-  "active_s": 280.3829999999999,
-  "wall_s": 911782.702,
+  "active_s": 280.3189999999999,
+  "wall_s": 911782.638,
   "turns": 35,
   "tool_calls": 14,
   "agents": 0,
   "tok_in": 364,
   "tok_out": 6853,
   "tok_cr": 899580,
-  "commits": 176,
-  "ins": 91840,
-  "del": 4959,
+  "commits": 177,
+  "ins": 91858,
+  "del": 4970,
   "jobs": 0,
   "job_s": 0
  },
  "git": {
-  "commits": 176,
+  "commits": 177,
   "first": "2026-10-29T00:47:41+01:00",
-  "last": "2026-12-14T03:31:17+01:00",
-  "ins": 91840,
-  "del": 4959,
+  "last": "2026-12-15T03:31:14+01:00",
+  "ins": 91858,
+  "del": 4970,
   "per_day": {
+   "2026-12-15": 1,
    "2026-12-14": 1,
    "2026-12-13": 1,
    "2026-12-12": 1,
@@ -148,8 +149,8 @@
    "commits": 1
   },
   "2026-11-12": {
-   "act": 180.61600000000004,
-   "prompts": 2,
+   "act": 180.55200000000002,
+   "prompts": 1,
    "commits": 2
   },
   "2026-11-13": {
@@ -311,6 +312,11 @@
    "act": 0.0,
    "prompts": 0,
    "commits": 1
+  },
+  "2026-12-15": {
+   "act": 0.0,
+   "prompts": 0,
+   "commits": 1
   }
  },
  "sessions": [
@@ -346,34 +352,6 @@
     "claude-fable-5-1"
    ],
    "versions": []
-  },
-  {
-   "id": "b4e7e216-5e3b-4499-ac75-dd21b7f8ad50",
-   "start": "2026-11-12T08:58:51.731000+00:00",
-   "end": "2026-11-12T08:58:51.795000+00:00",
-   "wall_s": 0.064,
-   "active_s": 0.064,
-   "active_s_by_gap": {
-    "5": 0.064,
-    "15": 0.064,
-    "30": 0.064
-   },
-   "prompts": 1,
-   "briefs": 0,
-   "turns": 0,
-   "tool_calls": 0,
-   "tools": {},
-   "agents": 0,
-   "tokens": {
-    "in": 0,
-    "out": 0,
-    "cache_read": 0,
-    "cache_create": 0
-   },
-   "models": [],
-   "versions": [
-    "2.1.311"
-   ]
   },
   {
    "id": "7957b95f-f562-40dd-94c3-a3610554e39f",

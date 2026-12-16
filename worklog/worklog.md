@@ -1,17 +1,16 @@
 # social-algebra work log
 
-_Generated 2026-12-15 03:30 (all time). Git history predates the transcripts (box sessions began 2026-09-13)._
+_Generated 2026-12-16 03:30 (all time). Git history predates the transcripts (box sessions began 2026-09-13)._
 
 | Repo | First | Last | Ses | Prm | Brf | Act h | Wall h | Trn | Tool | Agt | In M | Out M | CR M | Cmt | + | − | Jobs | Job m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| social-algebra | 2026-10-29 | 2026-12-14 | 3 | 6 | 2 | 0.1 | 253.3 | 35 | 14 | 0 | 0.0 | 0.0 | 0.9 | 176 | 91840 | 4959 | 0 | 0 |
+| social-algebra | 2026-10-29 | 2026-12-15 | 2 | 5 | 2 | 0.1 | 253.3 | 35 | 14 | 0 | 0.0 | 0.0 | 0.9 | 177 | 91858 | 4970 | 0 | 0 |
 
 ## Sessions
 
 | Id | Start | End | Wall h | Act h | Prm | Brf | Trn | Tool | Agt | Tok in/out/CR | Model | Ver |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1d268f6c | 2026-11-12 08:55 | 2026-11-22 22:12 | 253.3 | 0.1 | 4 | 2 | 35 | 14 | 0 | 0k/7k/0.9M | fable-5-1 |  |
-| b4e7e216 | 2026-11-12 08:58 | 2026-11-12 08:58 | 0.0 | 0.0 | 1 | 0 | 0 | 0 | 0 | 0k/0k/0.0M |  | 2.1.311 |
 | 7957b95f | 2026-11-20 19:56 | 2026-11-20 19:56 | 0.0 | 0.0 | 1 | 0 | 0 | 0 | 0 | 0k/0k/0.0M |  | 2.1.311 |
 
 ## By day
@@ -31,7 +30,7 @@ _Generated 2026-12-15 03:30 (all time). Git history predates the transcripts (bo
 | 2026-11-09 | 0.0 | 0 | 1 |
 | 2026-11-10 | 0.0 | 0 | 1 |
 | 2026-11-11 | 0.0 | 0 | 1 |
-| 2026-11-12 | 0.1 | 2 | 2 |
+| 2026-11-12 | 0.1 | 1 | 2 |
 | 2026-11-13 | 0.0 | 0 | 1 |
 | 2026-11-14 | 0.0 | 0 | 1 |
 | 2026-11-15 | 0.0 | 0 | 1 |
@@ -64,6 +63,7 @@ _Generated 2026-12-15 03:30 (all time). Git history predates the transcripts (bo
 | 2026-12-12 | 0.0 | 0 | 1 |
 | 2026-12-13 | 0.0 | 0 | 1 |
 | 2026-12-14 | 0.0 | 0 | 1 |
+| 2026-12-15 | 0.0 | 0 | 1 |
 
 ## Jobs
 
